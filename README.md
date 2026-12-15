@@ -25,6 +25,14 @@ The dashboard presents key metrics and visualisations to explore genome assembly
 ## Project Purpose
 To apply data visualisation techniques to biological datasets and make genomic information easier to explore and understand.
 
+## Download the Tableau Workbook
+
+The complete Tableau workbook, including the dashboard and supporting worksheets, is available here:
+
+[Download NCBI Genome Assembly Analytics Workbook](https://drive.google.com/file/d/1VorKaQBIVO0XImNqSUMOq8LhZsLN-FGY/view?usp=sharing)
+
+**Format:** `.twbx` (Tableau Packaged Workbook)
+
 ## Author
 Gourangi Gupta  
 B.Tech Computational Biology Student
