@@ -5,6 +5,10 @@ An exploratory data analytics project using NCBI genome assembly data, developed
 
 The dashboard presents key metrics and visualisations to explore genome assembly patterns and biological data.
 
+## Dashboard Preview
+
+![NCBI Genome Assembly Dashboard](NCBI-Dashboard.png)
+
 ## Dashboard Features
 - **Assembly Level Distribution:** Explores the distribution of genome assembly levels.
 - **Genome Release Trend:** Examines genome assembly releases over time.
